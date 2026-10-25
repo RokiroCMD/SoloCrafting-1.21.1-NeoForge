@@ -1,0 +1,42 @@
+{
+  "hologram_generic": {
+    "sounds": [
+      {
+        "name": "solo_crafting:hologram_generic",
+        "stream": false
+      }
+    ]
+  },
+  "hologram_generic02": {
+    "sounds": [
+      {
+        "name": "solo_crafting:hologram_generic02",
+        "stream": false
+      }
+    ]
+  },
+  "aptitude_upgrade": {
+    "sounds": [
+      {
+        "name": "solo_crafting:aptitude_upgrade",
+        "stream": false
+      }
+    ]
+  },
+  "aptitude_select": {
+    "sounds": [
+      {
+        "name": "solo_crafting:aptitude_select",
+        "stream": false
+      }
+    ]
+  },
+  "aptitude_select2": {
+    "sounds": [
+      {
+        "name": "solo_crafting:aptitude_select2",
+        "stream": false
+      }
+    ]
+  }
+}

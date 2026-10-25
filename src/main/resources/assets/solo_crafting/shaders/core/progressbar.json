@@ -1,0 +1,70 @@
+{
+  "blend": {
+    "func": "add",
+    "srcrgb": "srcalpha",
+    "dstrgb": "1-srcalpha"
+  },
+  "vertex": "solo_crafting:progressbar",
+  "fragment": "solo_crafting:progressbar",
+  "attributes": [
+    "Position",
+    "UV0"
+  ],
+  "samplers": [],
+  "uniforms": [
+    {
+      "name": "ModelViewMat",
+      "type": "matrix4x4",
+      "count": 16,
+      "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ]
+    },
+    {
+      "name": "ProjMat",
+      "type": "matrix4x4",
+      "count": 16,
+      "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ]
+    },
+    {
+      "name": "ProgressColor",
+      "type": "float",
+      "count": 3,
+      "values": [ 1.0, 1.0, 1.0 ]
+    },
+    {
+      "name": "Progress",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.5 ]
+    },
+    {
+      "name": "NewProgress",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.5 ]
+    },
+    {
+      "name": "BorderThicknes",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.0 ]
+    },
+    {
+      "name": "AnimationTime",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.5 ]
+    },
+    {
+      "name": "AnimationDuration",
+      "type": "float",
+      "count": 1,
+      "values": [ 1.0 ]
+    },
+    {
+      "name": "BackColor",
+      "type": "float",
+      "count": 3,
+      "values": [ 1.0, 1.0, 1.0 ]
+    }
+  ]
+}

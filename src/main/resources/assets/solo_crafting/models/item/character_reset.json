@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "solo_crafting:item/character_reset"
+  }
+}
