@@ -2,5 +2,7 @@
   "item.solo_crafting.debug": "Debug",
   "item.solo_crafting.character_reset": "Character Reset",
   "key.categories.solo_crafting": "Solo Crafting",
-  "key.solo_crafting.open_levelling_menu": "Open Levelling Menu"
+  "key.solo_crafting.open_levelling_menu": "Open Levelling Menu",
+  "entity.solo_crafting.portal": "Portal",
+  "event.solo_crafting.portal_spawned": "A mysterious %s portal has opened near %s..."
 }

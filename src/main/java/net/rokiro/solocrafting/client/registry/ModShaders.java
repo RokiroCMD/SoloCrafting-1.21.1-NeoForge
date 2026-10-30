@@ -18,6 +18,7 @@ public class ModShaders {
     private static ShaderInstance progressBarShader;
     private static ShaderInstance middleProgressBarShader;
     private static ShaderInstance hdIconShader;
+    private static ShaderInstance portalShader;
 
     @SubscribeEvent
     static void onRegisterShaders(RegisterShadersEvent event) throws IOException {
@@ -45,6 +46,12 @@ public class ModShaders {
                         DefaultVertexFormat.POSITION_TEX),
                 shaderInstance -> hdIconShader = shaderInstance
         );
+        event.registerShader(
+                new ShaderInstance(event.getResourceProvider(),
+                        ResourceLocation.fromNamespaceAndPath(SoloCrafting.MOD_ID, "portal"),
+                        DefaultVertexFormat.POSITION_TEX_COLOR),
+                shaderInstance -> portalShader = shaderInstance
+        );
     }
 
     public static ShaderInstance getHologramShader() {
@@ -58,5 +65,8 @@ public class ModShaders {
     }
     public static ShaderInstance getHdIconShader() {
         return hdIconShader;
+    }
+    public static ShaderInstance getPortalShader() {
+        return portalShader;
     }
 }

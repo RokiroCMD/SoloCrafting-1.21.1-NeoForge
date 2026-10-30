@@ -35,6 +35,7 @@ public class SoloCrafting {
         AttributeCapExpander.expandCap(Attributes.ATTACK_DAMAGE, 5_000_000.0);
         ModAttributes.ATTRIBUTES.register(modEventBus);
         ModItems.register(modEventBus);
+        ModEntities.register(modEventBus);
         ModAttachments.ATTACHMENT_TYPES.register(modEventBus);
         AptitudeRegistry.register(new StrengthAptitude());
         AptitudeRegistry.register(new VitalityAptitude());

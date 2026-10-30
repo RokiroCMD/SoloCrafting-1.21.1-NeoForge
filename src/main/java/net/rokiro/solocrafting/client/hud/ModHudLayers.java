@@ -19,6 +19,9 @@ public class ModHudLayers {
     private static final ResourceLocation LEVEL_PROGRESSION_LAYER =
             ResourceLocation.fromNamespaceAndPath(SoloCrafting.MOD_ID, "level_progression");
 
+    private static final ResourceLocation PORTAL_FLASH_LAYER =
+            ResourceLocation.fromNamespaceAndPath(SoloCrafting.MOD_ID, "portal_flash");
+
     @SubscribeEvent
     static void onRegisterGuiLayers(RegisterGuiLayersEvent event){
 
@@ -55,6 +58,11 @@ public class ModHudLayers {
                 LEVEL_PROGRESSION_LAYER,
                 LevelProgressRenderer::render
 
+        );
+        // Full-screen flash when crossing a portal (drawn over everything else in the HUD)
+        event.registerAboveAll(
+                PORTAL_FLASH_LAYER,
+                PortalCrossFeedback::render
         );
     }
 

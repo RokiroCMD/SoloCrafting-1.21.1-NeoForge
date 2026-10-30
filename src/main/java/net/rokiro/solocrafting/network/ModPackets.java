@@ -14,6 +14,7 @@ import net.rokiro.solocrafting.network.payload.s2c.AptitudeDataPayload;
 import net.rokiro.solocrafting.network.payload.s2c.DamageIndicatorPayload;
 import net.rokiro.solocrafting.network.payload.s2c.PlayerExpUpdatePayload;
 import net.rokiro.solocrafting.network.payload.s2c.PlayerLevelUpdatePayload;
+import net.rokiro.solocrafting.network.payload.s2c.PortalCrossPayload;
 
 @EventBusSubscriber(modid = SoloCrafting.MOD_ID)
 public class ModPackets {
@@ -57,6 +58,12 @@ public class ModPackets {
                 RequestAptitudeUpgradePayload.TYPE,
                 RequestAptitudeUpgradePayload.STREAM_CODEC,
                 C2SPayloadsHandler::handleAptitudeUpgradeRequest
+        );
+
+        registrar.playToClient(
+                PortalCrossPayload.TYPE,
+                PortalCrossPayload.STREAM_CODEC,
+                S2CPayloadHandler::handlePortalCross
         );
 
     }
